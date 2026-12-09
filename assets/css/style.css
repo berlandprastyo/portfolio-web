@@ -833,7 +833,21 @@ transform: translateY(-2px);
     flex-shrink: 1;
 }
 
+.navbar-floating.compact a:not(:first-child) {
+        width: 0;
+        max-width: 0;
+        padding-left: 0;
+        padding-right: 0;
 
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+    }
+
+    .navbar-floating.compact {
+        gap: 0;
+        padding: 3px;
+    }
 
 
 
